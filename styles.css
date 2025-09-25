@@ -25,9 +25,13 @@ body {
 .book {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   padding: 20px;
   border-bottom: 1px solid #eaeaea;
+}
+
+.book:last-child {
+  border-bottom: none;
 }
 
 .book img {
@@ -46,12 +50,12 @@ body {
 }
 
 .book-info p {
-  color: #777777;
+  color: #777777; /* author text color */
   margin: 5px 0 10px;
 }
 
 .price {
-  background-color: #2ecc71;
+  background-color: #2ecc71; /* price block color */
   color: white;
   padding: 8px;
   text-align: center;
